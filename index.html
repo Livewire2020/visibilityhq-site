@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"VisibilityHQ","email":"jeff@visibilityhq.com.au","telephone":"+61494741615","address":{"@type":"PostalAddress","addressLocality":"Perth","addressRegion":"WA","addressCountry":"AU"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"VisibilityHQ","url":"https://visibilityhq.com.au/","email":"jeff@visibilityhq.com.au","telephone":"+61494741615","address":{"@type":"PostalAddress","addressLocality":"Perth","addressRegion":"WA","addressCountry":"AU"},"areaServed":[{"@type":"City","name":"Clarkson"},{"@type":"City","name":"Merriwa"},{"@type":"City","name":"Ridgewood"},{"@type":"City","name":"Butler"},{"@type":"City","name":"Jindalee"},{"@type":"City","name":"Mindarie"},{"@type":"City","name":"Quinns Rocks"},{"@type":"City","name":"Joondalup"},{"@type":"City","name":"Heathridge"},{"@type":"City","name":"Currambine"},{"@type":"City","name":"Kinross"},{"@type":"City","name":"Ocean Reef"},{"@type":"City","name":"Burns Beach"},{"@type":"City","name":"Wanneroo"},{"@type":"City","name":"Carramar"},{"@type":"City","name":"Banksia Grove"},{"@type":"City","name":"Eglinton"},{"@type":"City","name":"Alkimos"},{"@type":"City","name":"Yanchep"},{"@type":"City","name":"Two Rocks"}],"sameAs":["https://www.facebook.com/profile.php?id=61593132253789","https://www.linkedin.com/company/visibilityhq-au"]}
 </script>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -66,8 +66,8 @@
     height: 64px;
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
   }
-  .nav-logo { display: flex; align-items: center; height: 40px; }
-  .nav-logo svg { height: 40px; width: auto; }
+  .nav-logo { display: flex; align-items: center; height: 44px; }
+  .nav-logo svg { height: 44px; width: auto; }
   .nav-cta {
     display: inline-flex; align-items: center; min-height: 44px;
     background: var(--amber);
@@ -86,7 +86,7 @@
   /* ─── HERO ────────────────────────────────── */
   #hero {
     background: var(--navy);
-    padding: 112px 24px 72px;
+    padding: 96px 24px 72px;
     position: relative;
     overflow: hidden;
   }
@@ -112,7 +112,7 @@
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 440px);
     gap: 56px;
-    align-items: center;
+    align-items: start;
     position: relative;
   }
   .hero-inner .vhq-card { margin: 0 auto; }
@@ -146,6 +146,8 @@
     margin-bottom: 32px;
     max-width: 540px;
   }
+  .hero-content { padding-top: 8px; }
+  .hero-sub-1 { margin-bottom: 14px; }
   .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
   .hero-line { font-size: 14px; color: var(--muted-dark); margin-top: 16px; }
   .btn-primary, .btn-ghost {
@@ -322,6 +324,7 @@
   }
   .plan-cta:hover { filter: brightness(1.15); }
   .plan-cta.solid { background: var(--accent); color: var(--navy); }
+  .pricing-under-2 { margin-top: 8px; font-weight: 400; color: var(--muted); }
   .pricing-under { margin-top: 28px; text-align: center; font-weight: 600; line-height: 1.5; }
   .pricing-small { margin-top: 6px; text-align: center; font-size: 14px; color: #44587A; }
 
@@ -352,6 +355,8 @@
   .faq summary { cursor: pointer; padding: 14px 0; min-height: 48px; line-height: 1.4; }
   .faq summary h3 { display: inline; font-family: 'Sora', sans-serif; font-weight: 600; font-size: 16px; }
   .faq details p { color: #334155; padding: 0 0 4px 18px; }
+  .areas-list { list-style: none; margin: 12px 0 20px; }
+  .areas-list li { margin-bottom: 10px; }
   .score-list { padding-left: 22px; margin: 8px 0 20px; }
   .score-list li { margin-bottom: 10px; }
 
@@ -363,7 +368,7 @@
   #contact a { color: var(--amber); display: inline-flex; align-items: center; min-height: 44px; }
   #contact p a { display: inline; }
   footer { background: #08111E; color: #B6C2D2; padding: 40px 24px; text-align: center; font-size: 14px; line-height: 1.6; }
-  .footer-logo svg { height: 36px; width: auto; margin-bottom: 12px; }
+  .footer-logo svg { height: 44px; width: auto; margin-bottom: 12px; }
   footer strong { color: var(--white); font-family: 'Sora', sans-serif; }
   footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; margin: 12px 0; }
   footer nav a { color: #E2E8F0; min-height: 44px; display: inline-flex; align-items: center; }
@@ -470,8 +475,8 @@
   }
   @media (max-width: 640px) {
     .site-nav, #hero, .section, footer { padding-left: 16px; padding-right: 16px; }
-    .nav-logo svg { height: 32px; }
-    .nav-cta { font-size: 13px; padding: 0 12px; }
+    .nav-logo svg { height: 35px; }
+    .nav-cta { font-size: 13px; padding: 4px 10px; line-height: 1.15; text-align: center; white-space: normal; }
     #hero { padding-top: 92px; padding-bottom: 56px; }
     .hero-actions { flex-direction: column; }
     .btn-primary, .btn-ghost { justify-content: center; text-align: center; }
@@ -499,7 +504,7 @@
 <nav class="site-nav" aria-label="Main">
   <div class="nav-logo">
     <!-- VisibilityHQ Logo: icon left of wordmark (Canva export) -->
-    <svg viewBox="0 0 300 72" width="167" height="40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VisibilityHQ logo">
+    <svg viewBox="12 12 280 48" width="257" height="44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VisibilityHQ logo">
       <!-- Icon: magnifying glass -->
       <circle cx="36" cy="36" r="22" fill="#3B82F6"/>
       <circle cx="36" cy="36" r="17.5" fill="#0F1B2D"/>
@@ -512,9 +517,8 @@
       <!-- Orbit ring -->
       <circle cx="36" cy="36" r="26" fill="none" stroke="#3B82F6" stroke-width="0.8" stroke-dasharray="4 6" opacity="0.35"/>
       <!-- Wordmark -->
-      <text x="82" y="30" font-family="'Sora',sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Visibility<tspan fill="#3B82F6">HQ</tspan></text>
-      <text x="84" y="50" font-family="'Sora',sans-serif" font-size="9" fill="#A5B5CC" letter-spacing="3">LOCAL VISIBILITY CHECKS</text>
-    </svg>
+      <text x="82" y="45" font-family="'Sora',sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Visibility<tspan fill="#3B82F6">HQ</tspan></text>
+          </svg>
   </div>
   <a href="#cta" class="nav-cta" onclick="openModal('modal-free'); return false;">Free Visibility Check</a>
 </nav>
@@ -528,8 +532,9 @@
   <div class="hero-inner">
     <div class="hero-content">
       <p class="hero-eyebrow">Perth's northern suburbs · Visibility checks for tradies</p>
-      <h1 class="hero-h1">Get found by local customers before they call the next tradie.</h1>
-      <p class="hero-sub">We check how your business appears across Google, your website, reviews, social media and local listings. See what's working, what needs attention and where to start, to help local customers find and contact you.</p>
+      <h1 class="hero-h1">Are local customers finding your business online?</h1>
+      <p class="hero-sub hero-sub-1">VisibilityHQ helps trades and local businesses in Perth understand how they show up online and where they can improve.</p>
+      <p class="hero-sub">We check your Google Business Profile, website, reviews, social media and local listings, then show you what's working, what needs attention and where to start.</p>
       <div class="hero-actions">
         <a href="#cta" class="btn-primary" onclick="openModal('modal-free'); return false;">Get Your Free Visibility Check →</a>
         <a href="#how" class="btn-ghost">See How It Works</a>
@@ -706,6 +711,7 @@
 
     </div>
     <p class="pricing-under">Not sure? Start with the free check. It shows which option, if any, you need.</p>
+    <p class="pricing-under pricing-under-2">Before spending on ads, SEO or new tools, it helps to know whether your online foundations are in good shape.</p>
     <p class="pricing-small">All prices include GST.</p>
   </div>
 </section>
@@ -724,13 +730,14 @@
 <section id="after-90-days" class="section bg-white">
   <div class="section-inner prose">
     <h2 class="section-h2">What happens after 90 days?</h2>
-    <p>Your included 90-day re-audit shows what has changed since your first assessment. We'll explain the results and tell you what, if anything, is worth doing next. One of three things can follow:</p>
+    <p>Your included 90-day re-audit shows what has changed since your first assessment. We'll explain the results, what's working and anything that may need attention.</p>
+    <p>Getting your online foundations right is the first step. Once they're in good shape, we can look at practical options for what, if anything, is worth doing next. We'll explain why something may help, what it involves and whether it's worth pursuing.</p>
     <ul class="outcomes">
-      <li><strong>Nothing more.</strong> Your foundations are in good shape.</li>
-      <li><strong>One more specific job.</strong> Quoted and agreed in writing.</li>
-      <li><strong>Optional upkeep.</strong> Only if the re-audit shows something needs regular attention, such as review requests not going out or business details changing. If that's the case we can discuss a month-to-month arrangement with a one-page scope and monthly price agreed in writing. No lock-in contract.</li>
+      <li><strong>Nothing more needed.</strong> Your foundations are in good shape. We'll explain what's working and what to keep an eye on. There's no need to pay for more work for the sake of it.</li>
+      <li><strong>One specific improvement.</strong> The re-audit may show something worth fixing, such as a Google Business Profile detail, an important business listing or a particular part of your website. We'll provide a written scope and price before you decide. Any further work is optional.</li>
+      <li><strong>Continue working together.</strong> As your business changes, new needs or opportunities may arise. We'll help you understand the options and decide whether any further work makes sense. Anything we do is agreed in writing before it starts, with no lock-in contract.</li>
     </ul>
-    <p>The re-audit is included with the Growth Plan and Done For You. There's no obligation to continue.</p>
+    <p>The 90-day re-audit is included with the Visibility Growth Plan and Done For You. There's no obligation to continue.</p>
   </div>
 </section>
 
@@ -759,6 +766,7 @@
     <details><summary><h3>How do I know the findings are right?</h3></summary><p>We base findings on what's publicly visible at the time we check: your Google profile, website, reviews and listings. Reports are dated. If you think we've got something factually wrong, tell us and we'll correct it.</p></details>
     <details><summary><h3>How long does it take?</h3></summary><p>We'll confirm the timing by email when you submit.</p></details>
     <details><summary><h3>Will this get me to number one on Google?</h3></summary><p>No one can promise that. We show what's affecting your visibility and what to fix first. Results also depend on Google and on your competitors.</p></details>
+    <details><summary><h3>Should I spend on ads or SEO first?</h3></summary><p>It's worth understanding your online foundations first. Your Google Business Profile, website, reviews and business listings all contribute to how your business appears online. We check these basics so you can see what's working, what needs attention and make a more informed decision about where to invest next. If your foundations are in good shape, we can discuss what else might help your business.</p></details>
     <details><summary><h3>Is this only for tradies?</h3></summary><p>We focus on tradies and local service businesses in Perth's northern suburbs. If you run another local business, request a free check and we'll tell you whether we can help.</p></details>
     <details><summary><h3>What's the difference between the Growth Plan and Done For You?</h3></summary><p>The Growth Plan gives you the detailed assessment and a plan you carry out yourself. Done For You means we carry out agreed Google Business Profile improvements for you. Both include a 90-day re-audit.</p></details>
     <details><summary><h3>Do you need my passwords?</h3></summary><p>No. We never ask for passwords. For Done For You, you invite us as a Manager on your Google Business Profile.</p></details>
@@ -788,16 +796,33 @@
   </div>
 </section>
 
+<!-- AREAS WE COVER -->
+<section id="areas" class="section bg-white">
+  <div class="section-inner narrow prose">
+    <h2 class="section-h2">Areas we cover</h2>
+    <p>We're based in Perth's northern suburbs and work with local trades and small businesses in and around:</p>
+    <ul class="areas-list">
+      <li><strong>Clarkson and the coast:</strong> Clarkson, Merriwa, Ridgewood, Butler, Jindalee, Mindarie, Quinns Rocks</li>
+      <li><strong>Joondalup and surrounds:</strong> Joondalup, Heathridge, Currambine, Kinross, Ocean Reef, Burns Beach</li>
+      <li><strong>Wanneroo area:</strong> Wanneroo, Carramar, Banksia Grove</li>
+      <li><strong>Further north:</strong> Eglinton, Alkimos, Yanchep, Two Rocks</li>
+    </ul>
+    <p>Not sure whether we cover your suburb? <a href="mailto:jeff@visibilityhq.com.au">Email us.</a></p>
+  </div>
+</section>
+
 <!-- ABOUT AND CONTACT -->
 <section id="contact" class="section">
   <div class="section-inner narrow prose">
     <h2 class="section-h2">About and contact</h2>
-    <p>VisibilityHQ is a Perth business that helps local trades and small businesses check and improve their online visibility. Questions before you request anything? <a href="mailto:jeff@visibilityhq.com.au">Email us.</a></p>
+    <p>VisibilityHQ is a Perth business that helps local trades and small businesses check and improve their online visibility. Questions before you request anything? <a href="mailto:jeff@visibilityhq.com.au">Email us.</a> <a href="/about">More about VisibilityHQ</a>.</p>
     <p>VisibilityHQ checks whether your business can be found, understood, trusted and contacted — before you spend more on marketing.</p>
     <ul class="contact-list">
       <li>Email: <a href="mailto:jeff@visibilityhq.com.au">jeff@visibilityhq.com.au</a></li>
       <li>Mobile: <a href="tel:+61494741615">0494 741 615</a></li>
       <li>Perth, Western Australia</li>
+      <li>Facebook: <a href="https://www.facebook.com/profile.php?id=61593132253789" rel="noopener" target="_blank">VisibilityHQ</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/company/visibilityhq-au" rel="noopener" target="_blank">VisibilityHQ</a></li>
       <li>ABN 45 048 664 541</li>
       <li>We reply on business days.</li>
     </ul>
@@ -1075,7 +1100,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">
-    <svg viewBox="0 0 300 72" width="150" height="36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VisibilityHQ logo">
+    <svg viewBox="12 12 280 48" width="257" height="44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VisibilityHQ logo">
       <circle cx="36" cy="36" r="22" fill="#3B82F6"/>
       <circle cx="36" cy="36" r="17.5" fill="#1A2E47"/>
       <circle cx="36" cy="36" r="13.5" fill="#FFFFFF"/>
@@ -1083,9 +1108,8 @@
       <circle cx="36" cy="25" r="4" fill="#FFFFFF"/>
       <line x1="53" y1="53" x2="65" y2="65" stroke="#0F1B2D" stroke-width="6" stroke-linecap="round"/>
       <circle cx="36" cy="36" r="26" fill="none" stroke="#3B82F6" stroke-width="0.8" stroke-dasharray="4 6" opacity="0.35"/>
-      <text x="82" y="30" font-family="'Sora',sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Visibility<tspan fill="#3B82F6">HQ</tspan></text>
-      <text x="84" y="50" font-family="'Sora',sans-serif" font-size="9" fill="#A5B5CC" letter-spacing="3">LOCAL VISIBILITY CHECKS</text>
-    </svg>
+      <text x="82" y="45" font-family="'Sora',sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Visibility<tspan fill="#3B82F6">HQ</tspan></text>
+          </svg>
   </div>
   <p><strong>VisibilityHQ — Check. Fix. Review and advise.</strong></p>
   <p>Helping Perth businesses understand their online visibility before spending more on marketing.</p>
@@ -1093,7 +1117,11 @@
     <a href="#how">How it works</a>
     <a href="#how-we-score">How we score</a>
     <a href="#faq">FAQ</a>
+    <a href="#areas">Areas we cover</a>
+    <a href="/about">About</a>
     <a href="#contact">Contact</a>
+    <a href="https://www.facebook.com/profile.php?id=61593132253789" rel="noopener" target="_blank">Facebook</a>
+    <a href="https://www.linkedin.com/company/visibilityhq-au" rel="noopener" target="_blank">LinkedIn</a>
     <a href="/privacy">Privacy policy</a>
     <a href="/terms">Terms</a>
   </nav>
