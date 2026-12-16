@@ -334,7 +334,7 @@
   }
   .plan-cta:hover { filter: brightness(1.15); }
   .plan-cta.solid { background: var(--accent); color: var(--navy); }
-  .pricing-under-2 { margin-top: 8px; font-size: 19px; font-weight: 400; color: var(--muted); }
+  .pricing-under-2 { max-width: 760px; margin: 20px auto 0; background: var(--white); border: 1px solid #C5D1E3; border-left: 5px solid var(--amber); border-radius: 12px; padding: 16px 22px; font-size: 20px; font-weight: 700; line-height: 1.4; color: var(--navy); text-align: left; }
   .pricing-under { margin-top: 28px; text-align: center; font-weight: 600; line-height: 1.5; }
   .pricing-small { margin-top: 6px; text-align: center; font-size: 14px; color: #44587A; }
 
@@ -746,7 +746,6 @@
         </ul>
         <div class="plan-bottom">
           <p class="plan-reaudit">Includes 90-day re-audit: we check back in, measure what has changed and advise what, if anything, needs doing</p>
-          <p class="plan-fine">Had our Growth Plan in the last 30 days? We credit the A$149 against this price.</p>
           <p class="plan-fine">Requires an existing Google Business Profile. Manager or Admin invite only. We never ask for passwords. Not included: website changes, ads or ongoing management. No ranking guarantees.</p>
           <button type="button" class="plan-cta" onclick="openModal('modal-dfy')">Choose Done For You →</button>
         </div>
@@ -793,40 +792,40 @@
     <div class="plus-grid">
 
       <article class="plus-card">
+        <h3 class="plus-name">AI search visibility reviews</h3>
+        <p class="plus-desc">Review how AI tools describe your business, which public information they appear to use, and where it's inaccurate or missing, then identify what to fix first.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('AI search visibility reviews')">Register your interest<span class="sr-only"> in AI search visibility reviews</span></button>
+      </article>
+      <article class="plus-card">
         <h3 class="plus-name">Google Business Profile support</h3>
-        <p class="plus-desc">Help setting up, improving and maintaining your Google Business Profile.</p>
+        <p class="plus-desc">Help set up, improve and maintain your Google Business Profile so customers can find accurate, useful information about your business.</p>
         <button type="button" class="plus-btn" onclick="openInterest('Google Business Profile support')">Register your interest<span class="sr-only"> in Google Business Profile support</span></button>
       </article>
 
       <article class="plus-card">
         <h3 class="plus-name">Website improvements</h3>
-        <p class="plus-desc">Make your website clearer, improve service and location information, and make it easier for customers to contact you.</p>
+        <p class="plus-desc">Make your website clearer and easier to use, with better service information, location details and ways for customers to get in touch.</p>
         <button type="button" class="plus-btn" onclick="openInterest('Website improvements')">Register your interest<span class="sr-only"> in Website improvements</span></button>
       </article>
 
       <article class="plus-card">
         <h3 class="plus-name">Ongoing visibility reviews</h3>
-        <p class="plus-desc">Periodic checks to see how your online presence is changing and identify what may need attention.</p>
+        <p class="plus-desc">Regularly review how your business appears online, track what has changed and identify areas that may need attention.</p>
         <button type="button" class="plus-btn" onclick="openInterest('Ongoing visibility reviews')">Register your interest<span class="sr-only"> in Ongoing visibility reviews</span></button>
       </article>
 
       <article class="plus-card">
         <h3 class="plus-name">Reviews support</h3>
-        <p class="plus-desc">Practical help with developing a process for asking genuine customers for feedback and responding to reviews.</p>
+        <p class="plus-desc">Develop a practical process for encouraging genuine customer feedback and responding to reviews professionally.</p>
         <button type="button" class="plus-btn" onclick="openInterest('Reviews support')">Register your interest<span class="sr-only"> in Reviews support</span></button>
       </article>
 
       <article class="plus-card">
-        <h3 class="plus-name">Business listings and local SEO</h3>
-        <p class="plus-desc">Help with consistent business information across directories and improving the way your business is represented in local search.</p>
-        <button type="button" class="plus-btn" onclick="openInterest('Business listings and local SEO')">Register your interest<span class="sr-only"> in Business listings and local SEO</span></button>
+        <h3 class="plus-name">Business listings and local search</h3>
+        <p class="plus-desc">Improve the consistency of your business information across online directories and strengthen how your business is represented in local search.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Business listings and local search')">Register your interest<span class="sr-only"> in Business listings and local search</span></button>
       </article>
 
-      <article class="plus-card">
-        <h3 class="plus-name">AI search visibility reviews</h3>
-        <p class="plus-desc">Explore how AI tools describe your business and what information they use.</p>
-        <button type="button" class="plus-btn" onclick="openInterest('AI search visibility reviews')">Register your interest<span class="sr-only"> in AI search visibility reviews</span></button>
-      </article>
     </div>
   </div>
 </section>
@@ -1216,12 +1215,12 @@
         <label for="p-service">Service you're interested in <span class="req" aria-hidden="true">*</span></label>
         <select id="p-service" name="Service Interested In" required>
           <option value="">Select one...</option>
+          <option>AI search visibility reviews</option>
           <option>Google Business Profile support</option>
           <option>Website improvements</option>
           <option>Ongoing visibility reviews</option>
           <option>Reviews support</option>
-          <option>Business listings and local SEO</option>
-          <option>AI search visibility reviews</option>
+          <option>Business listings and local search</option>
         </select>
       </div>
       <div class="form-row">
