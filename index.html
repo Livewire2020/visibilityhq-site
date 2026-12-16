@@ -86,7 +86,7 @@
   /* ─── HERO ────────────────────────────────── */
   #hero {
     background: var(--navy);
-    padding: 96px 24px 72px;
+    padding: 96px 24px 48px;
     position: relative;
     overflow: hidden;
   }
@@ -112,10 +112,10 @@
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 440px);
     gap: 56px;
-    align-items: start;
+    align-items: stretch;
     position: relative;
   }
-  .hero-inner .vhq-card { margin: 0 auto; }
+  .hero-inner .vhq-card { margin: 0 auto; align-self: start; }
   .hero-eyebrow {
     display: inline-block;
     background: rgba(245,166,35,0.12);
@@ -143,13 +143,23 @@
     font-size: 17px;
     line-height: 1.65;
     color: #C9D6EA;
-    margin-bottom: 32px;
+    margin-bottom: 0;
     max-width: 540px;
   }
-  .hero-content { padding-top: 8px; }
-  .hero-sub-1 { margin-bottom: 14px; }
+  .hero-content { display: flex; flex-direction: column; justify-content: flex-start; gap: 24px; }
+  .hero-content .hero-eyebrow { align-self: flex-start; }
+  .hero-sub-1 { margin-bottom: 14px; font-size: 18px; font-weight: 700; color: var(--white); line-height: 1.5; }
   .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
   .hero-line { font-size: 14px; color: var(--muted-dark); margin-top: 16px; }
+  .hero-ai { margin: 0; max-width: 540px; background: #1d3354; border: 1px solid #3a5a85; border-left: 5px solid var(--amber); border-radius: 10px; padding: 16px 18px; }
+  .hero-ai-h { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--white); margin-bottom: 8px; }
+  .hero-ai-h span { color: var(--amber); margin-right: 4px; }
+  .hero-ai p { font-size: 15px; line-height: 1.55; color: #D3DEEE; margin-bottom: 8px; }
+  .hero-ai .hero-ai-fine { font-size: 13px; color: #A5B5CC; margin: 4px 0 0; }
+  .hero-get { list-style: none; max-width: 540px; margin-top: 10px; display: grid; gap: 6px; }
+  .hero-get li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; font-size: 15px; line-height: 1.5; color: #D3DEEE; }
+  .hero-get li::before { content: '✓'; font-weight: 800; color: var(--teal); }
+  .hero-get-h { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-dark); margin-top: 18px; padding-top: 16px; border-top: 1px solid #2a4262; max-width: 540px; }
   .btn-primary, .btn-ghost {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 16px;
@@ -177,7 +187,7 @@
 
   /* ─── SAMPLE REPORT CARD (locked) ─────────── */
   .vhq-card{
-    --vhq-card:#14233a; --vhq-track:#0f1b2e; --vhq-line:#2a4262;
+    --vhq-card:#1d3354; --vhq-track:#152844; --vhq-line:#3a5a85;
     --vhq-text:#eaf0f8; --vhq-muted:#a5b5cc; --vhq-orange:#f5a623;
     --vhq-blue:#7db4ff; --vhq-green:#3ecf9e;
     width:100%; max-width:440px; box-sizing:border-box; padding:22px;
@@ -263,7 +273,7 @@
   .bg-white { background: var(--white); }
   .bg-slate { background: var(--slate); }
 
-  #how { background: #0B1424; color: var(--white); }
+  #how { background: #0B1424; color: var(--white); padding-top: 48px; }
   #how .section-eyebrow { color: var(--amber); }
   #how .section-lead { color: var(--muted-dark); }
   #pricing { background: #E9EEF6; }
@@ -324,12 +334,27 @@
   }
   .plan-cta:hover { filter: brightness(1.15); }
   .plan-cta.solid { background: var(--accent); color: var(--navy); }
-  .pricing-under-2 { margin-top: 8px; font-weight: 400; color: var(--muted); }
+  .pricing-under-2 { max-width: 760px; margin: 20px auto 0; background: var(--white); border: 1px solid #C5D1E3; border-left: 5px solid var(--amber); border-radius: 12px; padding: 16px 22px; font-size: 20px; font-weight: 700; line-height: 1.4; color: var(--navy); text-align: left; }
   .pricing-under { margin-top: 28px; text-align: center; font-weight: 600; line-height: 1.5; }
   .pricing-small { margin-top: 6px; text-align: center; font-size: 14px; color: #44587A; }
 
+  /* ─── PLUS (REGISTER INTEREST) ───────────── */
+  #after-90-days, #plus { background: #E9EEF6; }
+  #after-90-days .outcomes li { background: var(--white); }
+  #plus { padding-top: 0; }
+  #plus .section-lead { max-width: 720px; margin-bottom: 12px; }
+  .plus-notice { display: inline-block; font-size: 14px; font-weight: 600; color: #334155; background: var(--slate); border: 1px dashed #94A3B8; border-radius: 8px; padding: 8px 14px; margin-bottom: 32px; }
+  .plus-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .plus-card { background: #CFDAEA; border: 2px dashed #7D8FAA; border-radius: 16px; padding: 24px 22px 22px; display: flex; flex-direction: column; }
+  .plus-badge { align-self: flex-start; font-size: 12px; font-weight: 600; color: #334155; border: 1px solid #94A3B8; border-radius: 6px; padding: 2px 9px; margin-bottom: 12px; background: var(--white); }
+  .plus-name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 19px; line-height: 1.3; margin-bottom: 8px; color: var(--navy); }
+  .plus-desc { font-size: 15px; line-height: 1.55; color: #334155; margin-bottom: 18px; }
+  .plus-btn { margin-top: auto; width: 100%; min-height: 48px; padding: 12px 14px; border-radius: 10px; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 15px; cursor: pointer; background: #F4F7FB; color: var(--navy); border: 2px solid var(--navy); transition: background 0.2s; }
+  .plus-btn:hover { background: var(--white); }
+  .plus-fine { margin-top: 24px; font-size: 14px; line-height: 1.55; color: var(--muted); max-width: 720px; }
+
   /* ─── CTA SECTION ─────────────────────────── */
-  #cta { background: var(--navy); text-align: center; position: relative; overflow: hidden; }
+  #cta { background: var(--navy); text-align: center; position: relative; overflow: hidden; padding-top: 44px; padding-bottom: 44px; }
   #cta::before {
     content: '';
     position: absolute; inset: 0;
@@ -339,10 +364,10 @@
     background-size: 60px 60px;
   }
   .cta-inner { position: relative; max-width: 620px; margin: 0 auto; }
-  .cta-h2 { font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 5vw, 48px); letter-spacing: -1.5px; color: var(--white); line-height: 1.1; margin-bottom: 16px; }
+  .cta-h2 { font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(24px, 3.5vw, 32px); letter-spacing: -1px; color: var(--white); line-height: 1.15; margin-bottom: 10px; }
   .cta-h2 em { font-style: normal; color: var(--amber); }
-  .cta-sub { font-size: 16px; color: #C9D6EA; line-height: 1.6; margin-bottom: 32px; }
-  .cta-guarantee { font-size: 14px; color: var(--muted-dark); margin-top: 20px; }
+  .cta-sub { font-size: 15px; color: #C9D6EA; line-height: 1.55; margin-bottom: 20px; }
+  .cta-guarantee { font-size: 14px; color: var(--muted-dark); margin-top: 12px; }
 
   /* ─── AFTER 90 DAYS, COMMITMENTS, FAQ, SCORING ─ */
   .outcomes { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
@@ -470,14 +495,14 @@
 
   /* ─── RESPONSIVE ──────────────────────────── */
   @media (max-width: 900px) {
-    .hero-inner, .card-grid, .outcomes { grid-template-columns: minmax(0, 1fr); }
+    .hero-inner, .card-grid, .plus-grid, .outcomes { grid-template-columns: minmax(0, 1fr); }
     .section { padding: 64px 24px; }
   }
   @media (max-width: 640px) {
     .site-nav, #hero, .section, footer { padding-left: 16px; padding-right: 16px; }
     .nav-logo svg { height: 35px; }
     .nav-cta { font-size: 13px; padding: 4px 10px; line-height: 1.15; text-align: center; white-space: normal; }
-    #hero { padding-top: 92px; padding-bottom: 56px; }
+    #hero { padding-top: 92px; padding-bottom: 40px; }
     .hero-actions { flex-direction: column; }
     .btn-primary, .btn-ghost { justify-content: center; text-align: center; }
     .ticks { grid-template-columns: minmax(0, 1fr); }
@@ -531,15 +556,31 @@
   <div class="hero-glow"></div>
   <div class="hero-inner">
     <div class="hero-content">
+      <div class="hero-top">
       <p class="hero-eyebrow">Perth's northern suburbs · Visibility checks for tradies</p>
       <h1 class="hero-h1">Are local customers finding your business online?</h1>
-      <p class="hero-sub hero-sub-1">VisibilityHQ helps trades and local businesses in Perth understand how they show up online and where they can improve.</p>
+      <p class="hero-sub hero-sub-1">VisibilityHQ helps local trades and businesses in Perth understand how they show up online and where they can improve.</p>
       <p class="hero-sub">We check your Google Business Profile, website, reviews, social media and local listings, then show you what's working, what needs attention and where to start.</p>
+      </div>
+      <aside class="hero-ai" aria-labelledby="hero-ai-title">
+        <h2 class="hero-ai-h" id="hero-ai-title"><span aria-hidden="true">✦</span> Do AI tools have the right information about your business?</h2>
+        <p>Some people now ask AI tools for local recommendations. These tools may draw on public information such as your Google Business Profile, website, reviews and local listings.</p>
+        <p>The Visibility Check looks at how clearly and consistently your business appears across those sources. It doesn't test AI tools or predict what they'll say.</p>
+        <p class="hero-ai-fine">What an AI tool says is up to the tool, and answers can vary. We can't guarantee that your business will be mentioned.</p>
+      </aside>
+      <div class="hero-bottom">
       <div class="hero-actions">
         <a href="#cta" class="btn-primary" onclick="openModal('modal-free'); return false;">Get Your Free Visibility Check →</a>
         <a href="#how" class="btn-ghost">See How It Works</a>
       </div>
       <p class="hero-line">Free · No payment details · No obligation</p>
+      <p class="hero-get-h">What you receive by email</p>
+      <ul class="hero-get">
+        <li>Your visibility score out of 100</li>
+        <li>A five-category breakdown</li>
+        <li>Your three priority findings</li>
+      </ul>
+      </div>
     </div>
 
 <article class="vhq-card" aria-labelledby="vhq-sample-title">
@@ -660,6 +701,7 @@
         <div class="plan-bottom">
           <p class="plan-fine">The free check does not include detailed supporting evidence, in-depth competitor analysis or an action plan.</p>
           <p class="plan-fine">No payment details. No obligation.</p>
+          <p class="plan-fine">One free check per business. Further reviews are a paid service, quoted before you commit.</p>
           <button type="button" class="plan-cta solid" onclick="openModal('modal-free')">Get My Free Visibility Check →</button>
         </div>
       </article>
@@ -683,6 +725,7 @@
         <div class="plan-bottom">
           <p class="plan-reaudit">Includes 90-day re-audit to measure improvement</p>
           <p class="plan-fine">You make the changes. We re-check at 90 days.</p>
+          <p class="plan-fine">Choose Done For You within 30 days of receiving your plan and we credit the A$149.</p>
           <button type="button" class="plan-cta" onclick="openModal('modal-growth')">Choose the Visibility Growth Plan →</button>
         </div>
       </article>
@@ -727,7 +770,7 @@
 </section>
 
 <!-- AFTER 90 DAYS -->
-<section id="after-90-days" class="section bg-white">
+<section id="after-90-days" class="section">
   <div class="section-inner prose">
     <h2 class="section-h2">What happens after 90 days?</h2>
     <p>Your included 90-day re-audit shows what has changed since your first assessment. We'll explain the results, what's working and anything that may need attention.</p>
@@ -738,6 +781,53 @@
       <li><strong>Continue working together.</strong> As your business changes, new needs or opportunities may arise. We'll help you understand the options and decide whether any further work makes sense. Anything we do is agreed in writing before it starts, with no lock-in contract.</li>
     </ul>
     <p>The 90-day re-audit is included with the Visibility Growth Plan and Done For You. There's no obligation to continue.</p>
+  </div>
+</section>
+
+<!-- VISIBILITYHQ PLUS: register interest only -->
+<section id="plus" class="section">
+  <div class="section-inner">
+    <span class="section-eyebrow">VisibilityHQ Plus · Register interest</span>
+    <h2 class="section-h2">Getting your foundations right comes first.</h2>
+    <p class="section-lead" style="margin-bottom:40px">Once your online presence is in good shape, there may be other ways we can help you strengthen and maintain it.</p>
+    <div class="plus-grid">
+
+      <article class="plus-card">
+        <h3 class="plus-name">Visibility reviews</h3>
+        <p class="plus-desc">Regularly review how your business appears across Google, your website, online directories and other important sources. Track changes in your online presence, check that key business information stays accurate and consistent, and identify issues or opportunities that may need attention.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Visibility reviews')">Register your interest<span class="sr-only"> in Visibility reviews</span></button>
+      </article>
+
+      <article class="plus-card">
+        <h3 class="plus-name">AI search visibility support</h3>
+        <p class="plus-desc">Find out how AI tools describe your business and which public information they appear to draw on. Identify inaccurate or missing details and improve the information you control, including your Google Business Profile, website and local listings.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('AI search visibility support')">Register your interest<span class="sr-only"> in AI search visibility support</span></button>
+      </article>
+
+      <article class="plus-card">
+        <h3 class="plus-name">Website improvements</h3>
+        <p class="plus-desc">Make your website clearer and easier to navigate, with stronger service and location details and an obvious way for customers to get in touch. Update content and structure so visitors understand what you offer and what to do next.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Website improvements')">Register your interest<span class="sr-only"> in Website improvements</span></button>
+      </article>
+
+      <article class="plus-card">
+        <h3 class="plus-name">Business listings and local search</h3>
+        <p class="plus-desc">Improve the consistency of your business information across online directories and strengthen how your business is represented in local search.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Business listings and local search')">Register your interest<span class="sr-only"> in Business listings and local search</span></button>
+      </article>
+
+      <article class="plus-card">
+        <h3 class="plus-name">Google Business Profile support</h3>
+        <p class="plus-desc">Help set up, improve and maintain your Google Business Profile so customers can find accurate, useful information about your business.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Google Business Profile support')">Register your interest<span class="sr-only"> in Google Business Profile support</span></button>
+      </article>
+
+      <article class="plus-card">
+        <h3 class="plus-name">Reviews support</h3>
+        <p class="plus-desc">Develop a practical process for encouraging genuine customer feedback and responding to reviews professionally.</p>
+        <button type="button" class="plus-btn" onclick="openInterest('Reviews support')">Register your interest<span class="sr-only"> in Reviews support</span></button>
+      </article>
+</div>
   </div>
 </section>
 
@@ -761,14 +851,15 @@
   <div class="section-inner narrow prose faq">
     <h2 class="section-h2">FAQ</h2>
     <details><summary><h3>What do I get from the free check?</h3></summary><p>A score out of 100 with a five-category breakdown, a comparison with a selected local competitor where suitable, and your three priority findings, by email.</p></details>
-    <details><summary><h3>Is it really free? What's the catch?</h3></summary><p>No catch. There's no payment step and no obligation. If you'd like more detail or help afterwards, there are two paid options. If you don't, you keep the free check.</p></details>
+    <details><summary><h3>Is it really free? What's the catch?</h3></summary><p>No catch. There's no payment step and no obligation. If you'd like more detail or help afterwards, there are two paid options. If you don't, you keep the free check. The free check is a one-off for each business. If you'd like it repeated later, we will customise the check as a paid review, and we tell you the price before you commit.</p></details>
     <details><summary><h3>I've been burned by SEO before.</h3></summary><p>We don't sell monthly SEO. Our paid services are one-off, with the scope and price agreed in writing before work starts, and no ranking guarantees.</p></details>
     <details><summary><h3>How do I know the findings are right?</h3></summary><p>We base findings on what's publicly visible at the time we check: your Google profile, website, reviews and listings. Reports are dated. If you think we've got something factually wrong, tell us and we'll correct it.</p></details>
-    <details><summary><h3>How long does it take?</h3></summary><p>We'll confirm the timing by email when you submit.</p></details>
+    <details><summary><h3>How long does it take?</h3></summary><p>We email your free Visibility Check within 2 business days of your request.</p></details>
     <details><summary><h3>Will this get me to number one on Google?</h3></summary><p>No one can promise that. We show what's affecting your visibility and what to fix first. Results also depend on Google and on your competitors.</p></details>
     <details><summary><h3>Should I spend on ads or SEO first?</h3></summary><p>It's worth understanding your online foundations first. Your Google Business Profile, website, reviews and business listings all contribute to how your business appears online. We check these basics so you can see what's working, what needs attention and make a more informed decision about where to invest next. If your foundations are in good shape, we can discuss what else might help your business.</p></details>
+    <details><summary><h3>Can you get my business recommended by ChatGPT or other AI tools?</h3></summary><p>No one can guarantee that, and we don't. AI tools are run by independent companies, and only they control how their answers work. What a business can do is keep the public information those tools may use accurate and consistent: your Google Business Profile, website, reviews and listings. That's what our Visibility Check looks at. We don't test or score AI tools. If you'd like help understanding how AI tools describe your business, you can register your interest in AI search visibility support in the VisibilityHQ Plus section.</p></details>
     <details><summary><h3>Is this only for tradies?</h3></summary><p>We focus on tradies and local service businesses in Perth's northern suburbs. If you run another local business, request a free check and we'll tell you whether we can help.</p></details>
-    <details><summary><h3>What's the difference between the Growth Plan and Done For You?</h3></summary><p>The Growth Plan gives you the detailed assessment and a plan you carry out yourself. Done For You means we carry out agreed Google Business Profile improvements for you. Both include a 90-day re-audit.</p></details>
+    <details><summary><h3>What's the difference between the Growth Plan and Done For You?</h3></summary><p>The Growth Plan gives you the detailed assessment and a plan you carry out yourself. Done For You means we carry out agreed Google Business Profile improvements for you. Both include a 90-day re-audit. If you start with the Growth Plan and choose Done For You within 30 days of receiving it, we credit the A$149 against the A$499.</p></details>
     <details><summary><h3>Do you need my passwords?</h3></summary><p>No. We never ask for passwords. For Done For You, you invite us as a Manager on your Google Business Profile.</p></details>
     <details><summary><h3>What if I don't have a Google Business Profile, or it isn't verified?</h3></summary><p>We'll check it and contact you. Profile setup is a separate service (A$249 inc. GST). Google decides whether and when a profile is verified, and you may need to complete steps Google requires.</p></details>
     <details><summary><h3>Will I be charged monthly? Is there a contract?</h3></summary><p>No contract, and no monthly charges. The Growth Plan and Done For You are one-off. If we ever discuss ongoing help, it would be month-to-month and agreed in writing first.</p></details>
@@ -905,7 +996,7 @@
 
     <div class="form-success" id="success-modal-free" role="status" tabindex="-1">
       <div class="form-success-icon" aria-hidden="true">✓</div>
-      <p>Thanks, <span class="success-name"></span>. We've got your details and will email your free Visibility Check. If it doesn't arrive, check your junk folder.</p>
+      <p>Thanks, <span class="success-name"></span>. We've got your details and will email your free Visibility Check within 2 business days. If it doesn't arrive, check your junk folder.</p>
     </div>
   </div>
 </div>
@@ -1011,7 +1102,7 @@
 
     <div class="form-success" id="success-modal-growth" role="status" tabindex="-1">
       <div class="form-success-icon" aria-hidden="true">✓</div>
-      <p>Thanks, <span class="success-name"></span>. We'll email you a written scope and a PayPal invoice for the Visibility Growth Plan (A$149 inc. GST). Work starts once you've agreed the scope and paid.</p>
+      <p>Thanks, <span class="success-name"></span>. We'll email you a written scope and a PayPal invoice for the Visibility Growth Plan (A$149 inc. GST). Work starts once you've agreed the scope and paid. If you later choose Done For You within 30 days of receiving your plan, we credit the A$149.</p>
     </div>
   </div>
 </div>
@@ -1084,6 +1175,7 @@
         <li>After we agree the scope, you'll invite us as a Manager on your Google Business Profile. We will never ask for your Google password.</li>
         <li>We'll ask for up to 10 of your own photos once the scope is agreed.</li>
         <li>Not included: website changes, ads or ongoing management.</li>
+        <li>If you received our Growth Plan within the last 30 days, mention it in your request and we'll credit the A$149 on your invoice.</li>
         <li>Payment is by PayPal invoice after you agree the scope. We never take card details on this site.</li>
       </ul>
       <p class="form-consent"><a href="/privacy" target="_blank" rel="noopener">Privacy policy<span class="sr-only"> (opens in a new tab)</span></a></p>
@@ -1093,6 +1185,57 @@
     <div class="form-success" id="success-modal-dfy" role="status" tabindex="-1">
       <div class="form-success-icon" aria-hidden="true">✓</div>
       <p>Thanks, <span class="success-name"></span>. We'll email you a written scope and a PayPal invoice for Done For You (A$499 inc. GST). Work starts once you've agreed the scope and paid.<span class="success-noprofile" hidden> We'll check your profile first and contact you, because profile setup is a separate service (A$249 inc. GST).</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-plus">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="title-plus" tabindex="-1">
+    <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('modal-plus')">✕</button>
+    <h2 class="modal-title" id="title-plus">Register your interest</h2>
+    <p class="modal-sub">This service isn't available yet. Registering interest is not a booking, nothing is charged and there's no obligation. If we offer this service, it will be a paid service, with the price confirmed in writing before any work starts.</p>
+
+    <form name="plus-interest" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return handleSubmit(event, 'modal-plus')">
+      <input type="hidden" name="form-name" value="plus-interest" />
+      <input type="hidden" name="plan" value="plus-interest" />
+      <p class="hp-field" aria-hidden="true"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+      <div class="form-row">
+        <label for="p-business">Business name <span class="req" aria-hidden="true">*</span></label>
+        <input id="p-business" type="text" name="Business Name" autocomplete="organization" required>
+      </div>
+      <div class="form-row">
+        <label for="p-name">Contact name <span class="req" aria-hidden="true">*</span></label>
+        <input id="p-name" type="text" name="Full Name" autocomplete="name" required>
+      </div>
+      <div class="form-row">
+        <label for="p-email">Email address <span class="req" aria-hidden="true">*</span></label>
+        <input id="p-email" type="email" name="Email Address" autocomplete="email" required>
+      </div>
+      <div class="form-row">
+        <label for="p-service">Service you're interested in <span class="req" aria-hidden="true">*</span></label>
+        <select id="p-service" name="Service Interested In" required>
+          <option value="">Select one...</option>
+          <option>Visibility reviews</option>
+          <option>AI search visibility support</option>
+          <option>Website improvements</option>
+          <option>Business listings and local search</option>
+          <option>Google Business Profile support</option>
+          <option>Reviews support</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="p-note">What would you like help with? <span class="opt">(optional)</span></label>
+        <textarea id="p-note" name="Note"></textarea>
+      </div>
+
+      <p class="form-consent"><a href="/privacy" target="_blank" rel="noopener">Privacy policy<span class="sr-only"> (opens in a new tab)</span></a></p>
+      <button type="submit" class="form-submit-btn">Register my interest →</button>
+    </form>
+
+    <div class="form-success" id="success-modal-plus" role="status" tabindex="-1">
+      <div class="form-success-icon" aria-hidden="true">✓</div>
+      <p>Thank you, <span class="success-name"></span>, for registering your interest in <span class="success-service"></span>.</p>
     </div>
   </div>
 </div>
@@ -1171,6 +1314,12 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// Open the interest form with the chosen service already selected
+function openInterest(service) {
+  document.getElementById('p-service').value = service;
+  openModal('modal-plus');
+}
+
 // Ajax submit to Netlify so the page doesn't reload
 function handleSubmit(event, modalId) {
   event.preventDefault();
@@ -1188,6 +1337,8 @@ function handleSubmit(event, modalId) {
     success.querySelector('.success-name').textContent = formData.get('Full Name').trim();
     const noProfile = success.querySelector('.success-noprofile');
     if (noProfile) noProfile.hidden = !formData.has('No Verified Profile');
+    const svc = success.querySelector('.success-service');
+    if (svc) svc.textContent = formData.get('Service Interested In');
     form.style.display = 'none';
     success.classList.add('active');
     success.focus();
