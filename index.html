@@ -112,10 +112,10 @@
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 440px);
     gap: 56px;
-    align-items: start;
+    align-items: stretch;
     position: relative;
   }
-  .hero-inner .vhq-card { margin: 0 auto; }
+  .hero-inner .vhq-card { margin: 0 auto; align-self: start; }
   .hero-eyebrow {
     display: inline-block;
     background: rgba(245,166,35,0.12);
@@ -143,15 +143,19 @@
     font-size: 17px;
     line-height: 1.65;
     color: #C9D6EA;
-    margin-bottom: 32px;
+    margin-bottom: 0;
     max-width: 540px;
   }
-  .hero-content { padding-top: 8px; }
+  .hero-content { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+  .hero-content .hero-eyebrow { align-self: flex-start; }
   .hero-sub-1 { margin-bottom: 14px; }
   .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
   .hero-line { font-size: 14px; color: var(--muted-dark); margin-top: 16px; }
-  .hero-ai { margin-top: 24px; max-width: 560px; background: #E9EEF6; border-left: 5px solid var(--amber); border-radius: 10px; padding: 14px 18px; }
-  .hero-ai p { font-size: 15px; line-height: 1.6; color: #1E293B; }
+  .hero-ai { margin: 0; max-width: 540px; background: #E9EEF6; border-left: 5px solid var(--amber); border-radius: 10px; padding: 16px 18px; }
+  .hero-ai-h { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--navy); margin-bottom: 8px; }
+  .hero-ai-h span { color: var(--amber-text); margin-right: 4px; }
+  .hero-ai p { font-size: 15px; line-height: 1.55; color: #1E293B; margin-bottom: 8px; }
+  .hero-ai .hero-ai-fine { font-size: 13px; color: #44587A; margin: 4px 0 0; }
   .btn-primary, .btn-ghost {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 16px;
@@ -179,7 +183,7 @@
 
   /* ─── SAMPLE REPORT CARD (locked) ─────────── */
   .vhq-card{
-    --vhq-card:#14233a; --vhq-track:#0f1b2e; --vhq-line:#2a4262;
+    --vhq-card:#1d3354; --vhq-track:#152844; --vhq-line:#3a5a85;
     --vhq-text:#eaf0f8; --vhq-muted:#a5b5cc; --vhq-orange:#f5a623;
     --vhq-blue:#7db4ff; --vhq-green:#3ecf9e;
     width:100%; max-width:440px; box-sizing:border-box; padding:22px;
@@ -548,18 +552,25 @@
   <div class="hero-glow"></div>
   <div class="hero-inner">
     <div class="hero-content">
+      <div class="hero-top">
       <p class="hero-eyebrow">Perth's northern suburbs · Visibility checks for tradies</p>
       <h1 class="hero-h1">Are local customers finding your business online?</h1>
       <p class="hero-sub hero-sub-1">VisibilityHQ helps trades and local businesses in Perth understand how they show up online and where they can improve.</p>
       <p class="hero-sub">We check your Google Business Profile, website, reviews, social media and local listings, then show you what's working, what needs attention and where to start.</p>
+      </div>
+      <aside class="hero-ai" aria-labelledby="hero-ai-title">
+        <h2 class="hero-ai-h" id="hero-ai-title"><span aria-hidden="true">✦</span> Can AI tools find and understand your business?</h2>
+        <p>When people ask AI tools for local recommendations, they may draw on information from your Google Business Profile, website, reviews and local listings.</p>
+        <p>VisibilityHQ checks how clearly and consistently your business is represented.</p>
+        <p class="hero-ai-fine">No guarantee of AI recommendations or rankings.</p>
+      </aside>
+      <div class="hero-bottom">
       <div class="hero-actions">
         <a href="#cta" class="btn-primary" onclick="openModal('modal-free'); return false;">Get Your Free Visibility Check →</a>
         <a href="#how" class="btn-ghost">See How It Works</a>
       </div>
       <p class="hero-line">Free · No payment details · No obligation</p>
-      <aside class="hero-ai" aria-label="AI search">
-        <p>More people now ask AI tools for local recommendations. No one can control what those tools say or guarantee that a business is named. They may draw on public information such as your Google Business Profile, website, reviews and listings, which are the basics the Visibility Check looks at.</p>
-      </aside>
+      </div>
     </div>
 
 <article class="vhq-card" aria-labelledby="vhq-sample-title">
