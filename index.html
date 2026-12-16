@@ -150,6 +150,8 @@
   .hero-sub-1 { margin-bottom: 14px; }
   .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
   .hero-line { font-size: 14px; color: var(--muted-dark); margin-top: 16px; }
+  .hero-ai { margin-top: 24px; max-width: 560px; background: #E9EEF6; border-left: 5px solid var(--amber); border-radius: 10px; padding: 14px 18px; }
+  .hero-ai p { font-size: 15px; line-height: 1.6; color: #1E293B; }
   .btn-primary, .btn-ghost {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 16px;
@@ -555,6 +557,9 @@
         <a href="#how" class="btn-ghost">See How It Works</a>
       </div>
       <p class="hero-line">Free · No payment details · No obligation</p>
+      <aside class="hero-ai" aria-label="AI search">
+        <p>More people now ask AI tools for local recommendations. No one can control what those tools say or guarantee that a business is named. They may draw on public information such as your Google Business Profile, website, reviews and listings, which are the basics the Visibility Check looks at.</p>
+      </aside>
     </div>
 
 <article class="vhq-card" aria-labelledby="vhq-sample-title">
@@ -698,6 +703,7 @@
         <div class="plan-bottom">
           <p class="plan-reaudit">Includes 90-day re-audit to measure improvement</p>
           <p class="plan-fine">You make the changes. We re-check at 90 days.</p>
+          <p class="plan-fine">Choose Done For You within 30 days of receiving your plan and we credit the A$149.</p>
           <button type="button" class="plan-cta" onclick="openModal('modal-growth')">Choose the Visibility Growth Plan →</button>
         </div>
       </article>
@@ -719,6 +725,7 @@
         </ul>
         <div class="plan-bottom">
           <p class="plan-reaudit">Includes 90-day re-audit: we check back in, measure what has changed and advise what, if anything, needs doing</p>
+          <p class="plan-fine">Had our Growth Plan in the last 30 days? We credit the A$149 against this price.</p>
           <p class="plan-fine">Requires an existing Google Business Profile. Manager or Admin invite only. We never ask for passwords. Not included: website changes, ads or ongoing management. No ranking guarantees.</p>
           <button type="button" class="plan-cta" onclick="openModal('modal-dfy')">Choose Done For You →</button>
         </div>
@@ -826,12 +833,11 @@
     <details><summary><h3>Is it really free? What's the catch?</h3></summary><p>No catch. There's no payment step and no obligation. If you'd like more detail or help afterwards, there are two paid options. If you don't, you keep the free check.</p></details>
     <details><summary><h3>I've been burned by SEO before.</h3></summary><p>We don't sell monthly SEO. Our paid services are one-off, with the scope and price agreed in writing before work starts, and no ranking guarantees.</p></details>
     <details><summary><h3>How do I know the findings are right?</h3></summary><p>We base findings on what's publicly visible at the time we check: your Google profile, website, reviews and listings. Reports are dated. If you think we've got something factually wrong, tell us and we'll correct it.</p></details>
-    <details><summary><h3>How long does it take?</h3></summary><p>We'll confirm the timing by email when you submit.</p></details>
+    <details><summary><h3>How long does it take?</h3></summary><p>We email your free Visibility Check within 2 business days of your request.</p></details>
     <details><summary><h3>Will this get me to number one on Google?</h3></summary><p>No one can promise that. We show what's affecting your visibility and what to fix first. Results also depend on Google and on your competitors.</p></details>
     <details><summary><h3>Should I spend on ads or SEO first?</h3></summary><p>It's worth understanding your online foundations first. Your Google Business Profile, website, reviews and business listings all contribute to how your business appears online. We check these basics so you can see what's working, what needs attention and make a more informed decision about where to invest next. If your foundations are in good shape, we can discuss what else might help your business.</p></details>
-    <details><summary><h3>What about ChatGPT and AI search?</h3></summary><p>More people now ask AI tools for local recommendations. No one can control what those tools say or guarantee that a business is named. They may draw on public information such as your Google Business Profile, website, reviews and listings, which are the basics the Visibility Check looks at. If you'd like help understanding how AI tools describe your business, you can register your interest in AI search visibility reviews in the VisibilityHQ Plus section.</p></details>
     <details><summary><h3>Is this only for tradies?</h3></summary><p>We focus on tradies and local service businesses in Perth's northern suburbs. If you run another local business, request a free check and we'll tell you whether we can help.</p></details>
-    <details><summary><h3>What's the difference between the Growth Plan and Done For You?</h3></summary><p>The Growth Plan gives you the detailed assessment and a plan you carry out yourself. Done For You means we carry out agreed Google Business Profile improvements for you. Both include a 90-day re-audit.</p></details>
+    <details><summary><h3>What's the difference between the Growth Plan and Done For You?</h3></summary><p>The Growth Plan gives you the detailed assessment and a plan you carry out yourself. Done For You means we carry out agreed Google Business Profile improvements for you. Both include a 90-day re-audit. If you start with the Growth Plan and choose Done For You within 30 days of receiving it, we credit the A$149 against the A$499.</p></details>
     <details><summary><h3>Do you need my passwords?</h3></summary><p>No. We never ask for passwords. For Done For You, you invite us as a Manager on your Google Business Profile.</p></details>
     <details><summary><h3>What if I don't have a Google Business Profile, or it isn't verified?</h3></summary><p>We'll check it and contact you. Profile setup is a separate service (A$249 inc. GST). Google decides whether and when a profile is verified, and you may need to complete steps Google requires.</p></details>
     <details><summary><h3>Will I be charged monthly? Is there a contract?</h3></summary><p>No contract, and no monthly charges. The Growth Plan and Done For You are one-off. If we ever discuss ongoing help, it would be month-to-month and agreed in writing first.</p></details>
@@ -968,7 +974,7 @@
 
     <div class="form-success" id="success-modal-free" role="status" tabindex="-1">
       <div class="form-success-icon" aria-hidden="true">✓</div>
-      <p>Thanks, <span class="success-name"></span>. We've got your details and will email your free Visibility Check. If it doesn't arrive, check your junk folder.</p>
+      <p>Thanks, <span class="success-name"></span>. We've got your details and will email your free Visibility Check within 2 business days. If it doesn't arrive, check your junk folder.</p>
     </div>
   </div>
 </div>
@@ -1074,7 +1080,7 @@
 
     <div class="form-success" id="success-modal-growth" role="status" tabindex="-1">
       <div class="form-success-icon" aria-hidden="true">✓</div>
-      <p>Thanks, <span class="success-name"></span>. We'll email you a written scope and a PayPal invoice for the Visibility Growth Plan (A$149 inc. GST). Work starts once you've agreed the scope and paid.</p>
+      <p>Thanks, <span class="success-name"></span>. We'll email you a written scope and a PayPal invoice for the Visibility Growth Plan (A$149 inc. GST). Work starts once you've agreed the scope and paid. If you later choose Done For You within 30 days of receiving your plan, we credit the A$149.</p>
     </div>
   </div>
 </div>
@@ -1147,6 +1153,7 @@
         <li>After we agree the scope, you'll invite us as a Manager on your Google Business Profile. We will never ask for your Google password.</li>
         <li>We'll ask for up to 10 of your own photos once the scope is agreed.</li>
         <li>Not included: website changes, ads or ongoing management.</li>
+        <li>If you received our Growth Plan within the last 30 days, mention it in your request and we'll credit the A$149 on your invoice.</li>
         <li>Payment is by PayPal invoice after you agree the scope. We never take card details on this site.</li>
       </ul>
       <p class="form-consent"><a href="/privacy" target="_blank" rel="noopener">Privacy policy<span class="sr-only"> (opens in a new tab)</span></a></p>
